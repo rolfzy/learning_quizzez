@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:learning_quizzez/ProfilePage.dart';
+import 'package:learning_quizzez/QuizzPage.dart';
 import 'package:learning_quizzez/ScoreBoardPage.dart';
 import 'Data/Data.dart';
 
@@ -17,7 +18,7 @@ class _HomepageState extends State<Homepage> {
 
   final List<Widget> _pages = [
     const HomeContent(),
-    const HomeContent(),
+    const Quizzpage(),
     const Scoreboardpage(),
     const Profilepage(),
   ];
